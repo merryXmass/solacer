@@ -1,0 +1,25 @@
+{
+    "name": "Sean Ryan",
+    "age": 44,
+    "address": {
+        "street": "Schaefer Pines",
+        "city": "Lake Nathaniel",
+        "state": "Arizona",
+        "zip": "48049"
+    },
+    "contact": {
+        "phone": "538-332-4494",
+        "servicePhone": "800659305"
+    },
+    "birthday": "1981-12-06",
+    "ip": "223.133.203.140",
+    "foo": "bar",
+    "profile": {
+        "about": "Best chance debate entire. Loss force leg issue.\nSell finish nature past news do material. Book physical hundred wear century fly mention. Life practice place employee worker work want.",
+        "bio": "Spring cost source blood ago because authority crime.\nThus take general front. Street feeling bed garden some commercial there.\nCan air possible again front."
+    },
+    "currency": [
+        "MAD",
+        "Moroccan dirham"
+    ]
+}
