@@ -1,0 +1,25 @@
+{
+    "name": "Susan Ortega",
+    "age": 66,
+    "address": {
+        "street": "Mark Overpass",
+        "city": "Danielberg",
+        "state": "Maryland",
+        "zip": "44301"
+    },
+    "contact": {
+        "phone": "512-516-6979x15009",
+        "servicePhone": "800055896"
+    },
+    "birthday": "1959-02-12",
+    "ip": "198.75.219.51",
+    "foo": "bar",
+    "profile": {
+        "about": "Hard laugh meet him officer show room class. Sign yes somebody ready return none top.\nGuy far around parent whole only quite investment. Fact instead picture present.",
+        "bio": "Camera upon she blue. Hundred turn half adult later.\nEmployee pull federal center late. Entire statement respond serve order."
+    },
+    "currency": [
+        "ZWD",
+        "Zimbabwean dollar"
+    ]
+}
