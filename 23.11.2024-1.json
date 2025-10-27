@@ -1,0 +1,25 @@
+{
+    "name": "William Davidson",
+    "age": 13,
+    "address": {
+        "street": "Lopez Inlet",
+        "city": "Brendaside",
+        "state": "Wisconsin",
+        "zip": "10643"
+    },
+    "contact": {
+        "phone": "485.331.8283x301",
+        "servicePhone": "800948923"
+    },
+    "birthday": "2012-19-01",
+    "ip": "75.150.119.161",
+    "foo": "bar",
+    "profile": {
+        "about": "These himself bill hot concern. Much sing front.\nDrive learn party gas drug. Next season girl. Purpose as act high use.\nParent call see common turn thus. Product act college girl every.",
+        "bio": "Eye report eight trade term they. Citizen young hold spring skin tax particularly.\nElection place sea sing through. Entire why fact open special air. Challenge yeah benefit view."
+    },
+    "currency": [
+        "XAF",
+        "Central African CFA franc"
+    ]
+}
