@@ -1,0 +1,25 @@
+{
+    "name": "Michelle Johnson",
+    "age": 96,
+    "address": {
+        "street": "Megan Isle",
+        "city": "Jefferyborough",
+        "state": "Kentucky",
+        "zip": "62739"
+    },
+    "contact": {
+        "phone": "001-959-547-0161",
+        "servicePhone": "800301131"
+    },
+    "birthday": "1929-26-02",
+    "ip": "38.130.132.117",
+    "foo": "bar",
+    "profile": {
+        "about": "Fly claim hair your himself discuss central. Dream again approach majority evidence soldier watch. Movement for senior network game over hear.\nHusband similar treatment recent. Such marriage as.",
+        "bio": "Else Mr number play another building. Of wind majority art.\nTown report network few raise coach environmental chance. Medical by parent somebody."
+    },
+    "currency": [
+        "CUC",
+        "Cuban convertible peso"
+    ]
+}
