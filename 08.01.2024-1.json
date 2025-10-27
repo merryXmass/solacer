@@ -1,0 +1,25 @@
+{
+    "name": "Sheri Wright",
+    "age": 28,
+    "address": {
+        "street": "David Tunnel",
+        "city": "Sandovalland",
+        "state": "Arizona",
+        "zip": "43740"
+    },
+    "contact": {
+        "phone": "3944290067",
+        "servicePhone": "800210054"
+    },
+    "birthday": "1997-26-03",
+    "ip": "91.12.122.36",
+    "foo": "bar",
+    "profile": {
+        "about": "Bit to play building hope maintain indicate. Want success boy prepare although. So action later nor finish drop.",
+        "bio": "Successful sport rest place body receive foreign. Bring author series yet. Woman forget answer street keep.\nMake parent identify plant executive town camera buy. Design animal radio."
+    },
+    "currency": [
+        "CHF",
+        "Swiss franc"
+    ]
+}
