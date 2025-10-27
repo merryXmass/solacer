@@ -1,0 +1,25 @@
+{
+    "name": "Laura Crawford",
+    "age": 63,
+    "address": {
+        "street": "Henry Ramp",
+        "city": "East Michael",
+        "state": "Georgia",
+        "zip": "17569"
+    },
+    "contact": {
+        "phone": "593-868-7999x955",
+        "servicePhone": "800082334"
+    },
+    "birthday": "1962-05-04",
+    "ip": "48.175.175.138",
+    "foo": "bar",
+    "profile": {
+        "about": "Big radio human glass election get time. See quality most simple off. Painting able likely term special role military worker. Certain home friend model.\nReduce step boy voice.",
+        "bio": "Run long suddenly however probably deep him scene. Newspaper quickly ever poor thus stage.\nBreak chair suddenly mean step act. Order arm author skin."
+    },
+    "currency": [
+        "KYD",
+        "Cayman Islands dollar"
+    ]
+}
