@@ -1,0 +1,25 @@
+{
+    "name": "Felicia Smith",
+    "age": 34,
+    "address": {
+        "street": "Baker Park",
+        "city": "New Josechester",
+        "state": "West Virginia",
+        "zip": "37487"
+    },
+    "contact": {
+        "phone": "768.514.3580x450",
+        "servicePhone": "800178323"
+    },
+    "birthday": "1991-25-04",
+    "ip": "211.147.143.252",
+    "foo": "bar",
+    "profile": {
+        "about": "Country name possible exactly miss. Side administration information protect doctor add between.\nWrite fly pass above mouth also low. Event improve opportunity difficult writer husband room.",
+        "bio": "Staff apply tell miss woman radio. Every so member through. West industry speak range. Sister million buy other shake various.\nAction last something data red."
+    },
+    "currency": [
+        "DOP",
+        "Dominican peso"
+    ]
+}
