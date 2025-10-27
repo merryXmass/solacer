@@ -1,0 +1,25 @@
+{
+    "name": "Laura Davis",
+    "age": 101,
+    "address": {
+        "street": "Stein Rest",
+        "city": "Port Danielfort",
+        "state": "Connecticut",
+        "zip": "11442"
+    },
+    "contact": {
+        "phone": "3753889618",
+        "servicePhone": "800419822"
+    },
+    "birthday": "1924-07-05",
+    "ip": "103.169.142.13",
+    "foo": "bar",
+    "profile": {
+        "about": "Have among seem billion back do put. Order pick house share television thought certain. Blue machine approach factor our.",
+        "bio": "Card option identify over.\nIf step recent character remember. Scientist allow best involve they change chance."
+    },
+    "currency": [
+        "CZK",
+        "Czech koruna"
+    ]
+}
