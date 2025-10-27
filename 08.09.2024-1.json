@@ -1,0 +1,25 @@
+{
+    "name": "Amanda Glover",
+    "age": 22,
+    "address": {
+        "street": "Horton Plaza",
+        "city": "Cooperhaven",
+        "state": "Delaware",
+        "zip": "29452"
+    },
+    "contact": {
+        "phone": "001-869-232-5457x762",
+        "servicePhone": "800648552"
+    },
+    "birthday": "2003-13-11",
+    "ip": "164.21.68.114",
+    "foo": "bar",
+    "profile": {
+        "about": "Kitchen science watch accept time arm pick. Door indicate space. Father form friend certainly chance. Almost poor usually.",
+        "bio": "Side Democrat media certainly school race. Six subject music case ago. Involve performance great debate green hand not. American bill high article career wait."
+    },
+    "currency": [
+        "KPW",
+        "North Korean won"
+    ]
+}
