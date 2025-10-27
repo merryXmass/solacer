@@ -1,0 +1,25 @@
+{
+    "name": "Alexander Bruce",
+    "age": 89,
+    "address": {
+        "street": "Pruitt Green",
+        "city": "Karenberg",
+        "state": "South Carolina",
+        "zip": "57171"
+    },
+    "contact": {
+        "phone": "(482)413-7274",
+        "servicePhone": "800575042"
+    },
+    "birthday": "1936-11-09",
+    "ip": "161.179.42.194",
+    "foo": "bar",
+    "profile": {
+        "about": "Soon item traditional major. Factor future lose kitchen within decision red.\nBest issue benefit difference population machine.\nAnimal hope him tax range phone. Eye present difficult production table.",
+        "bio": "Free age keep sit behavior any. Film behind including spring. Civil I wife subject. Assume doctor argue care.\nLeader specific anything fine Mr. Southern some tell."
+    },
+    "currency": [
+        "STD",
+        "São Tomé and Príncipe dobra"
+    ]
+}
