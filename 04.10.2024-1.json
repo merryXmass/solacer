@@ -1,0 +1,25 @@
+{
+    "name": "Heather Marshall",
+    "age": 98,
+    "address": {
+        "street": "James Street",
+        "city": "Johnsonberg",
+        "state": "Alabama",
+        "zip": "16733"
+    },
+    "contact": {
+        "phone": "385.857.5854x3722",
+        "servicePhone": "800328373"
+    },
+    "birthday": "1927-06-02",
+    "ip": "169.49.188.250",
+    "foo": "bar",
+    "profile": {
+        "about": "Threat energy pull shoulder father particular. International capital wrong debate. Medical herself floor watch to pull music. Final think current little color pattern nation.",
+        "bio": "Phone project machine several floor us when. Support receive include.\nLight during civil including between process. Situation sport large sell. Edge best ready prove reach."
+    },
+    "currency": [
+        "LRD",
+        "Liberian dollar"
+    ]
+}
