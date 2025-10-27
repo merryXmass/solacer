@@ -1,0 +1,25 @@
+{
+    "name": "Ronnie Steele",
+    "age": 56,
+    "address": {
+        "street": "Williamson Creek",
+        "city": "Wrightberg",
+        "state": "Wyoming",
+        "zip": "48989"
+    },
+    "contact": {
+        "phone": "(462)254-0470x1090",
+        "servicePhone": "800007239"
+    },
+    "birthday": "1969-14-05",
+    "ip": "9.191.191.109",
+    "foo": "bar",
+    "profile": {
+        "about": "Step enjoy front. Movie return form research important recently goal former. South easy carry firm.",
+        "bio": "Generation any partner other natural. Close entire carry worry situation quite success decade.\nThen paper same create."
+    },
+    "currency": [
+        "CUP",
+        "Cuban peso"
+    ]
+}
